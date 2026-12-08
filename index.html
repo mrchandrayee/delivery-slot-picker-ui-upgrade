@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Delivery Slot Picker UI Upgrade</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<main class="page">
+  <header class="hero">
+    <h1>DELIVERY SLOT PICKER<br>UI UPGRADE</h1>
+    <p>HTML | CSS</p>
+  </header>
+
+  <section class="showcase">
+    <article class="demo basic-demo">
+      <h2>Basic Delivery Slot Picker</h2>
+      <div class="delivery-card basic-card" id="basicCard">
+        <div class="basic-heading">
+          <span class="truck-icon blue"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M4 11h25v22H4zM29 19h8l7 8v6H29z" fill="currentColor"/><path d="M34 21v7h8M11 38a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM36 38a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z" fill="none" stroke="currentColor" stroke-width="3"/><path d="M8 16h13M8 21h10" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg></span>
+          <div><h3>Choose your delivery slot</h3><p>Pick a time, confirm it.</p></div>
+        </div>
+        <div class="basic-options">
+          <button class="basic-option active" type="button" data-slot="Today" data-time="6–8pm">
+            <span class="radio"></span><span class="option-copy"><strong>Today</strong><small>Most people are home by then.</small></span><span class="time-pill">6–8pm</span>
+          </button>
+          <button class="basic-option" type="button" data-slot="Tomorrow" data-time="9–11am">
+            <span class="radio"></span><span class="option-copy"><strong>Tomorrow</strong><small>Morning drop-off, less waiting.</small></span><span class="time-pill">9–11am</span>
+          </button>
+          <button class="basic-option" type="button" data-slot="Pickup" data-time="Ready in 15m">
+            <span class="radio"></span><span class="option-copy"><strong>Pickup</strong><small>No delivery fee. Faster.</small></span><span class="time-pill">Ready in 15m</span>
+          </button>
+        </div>
+        <button class="basic-confirm" type="button"><span>Confirm Slot</span><b>→</b></button>
+        <div class="basic-success" role="status" aria-live="polite"></div>
+      </div>
+    </article>
+
+    <article class="demo premium-demo">
+      <h2>Premium Delivery Slot Picker</h2>
+      <div class="delivery-card premium-card" id="premiumCard">
+        <div class="premium-hero">
+          <span class="premium-truck"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M4 11h25v22H4zM29 19h8l7 8v6H29z" fill="currentColor"/><path d="M34 21v7h8M11 38a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM36 38a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z" fill="none" stroke="currentColor" stroke-width="3"/><path d="M8 16h13M8 21h10" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg></span>
+          <div><h3>Choose your delivery slot</h3><p>Select date &amp; time for your order</p></div>
+        </div>
+        <div class="premium-body">
+          <div class="premium-date-section">
+            <button class="date-option active" type="button" data-date="Today" data-day="Nov 4"><span class="calendar-icon">▦</span><strong>Today</strong><small>Nov 4</small></button>
+            <button class="date-option" type="button" data-date="Tomorrow" data-day="Nov 5"><span class="calendar-icon">▦</span><strong>Tomorrow</strong><small>Nov 5</small></button>
+            <button class="date-option" type="button" data-date="Wed" data-day="Nov 6"><span class="calendar-icon">▦</span><strong>Wed</strong><small>Nov 6</small></button>
+            <button class="date-option" type="button" data-date="Thu" data-day="Nov 7"><span class="calendar-icon">▦</span><strong>Thu</strong><small>Nov 7</small></button>
+          </div>
+          <section class="time-section">
+            <h4><span>◷</span> Available Time Slots</h4>
+            <div class="time-options">
+              <button class="time-option active" type="button">6–8pm</button>
+              <button class="time-option" type="button">8–10pm</button>
+              <button class="time-option" type="button">10pm–12am</button>
+              <button class="time-option" type="button">12–2pm</button>
+              <button class="time-option" type="button">2–4pm</button>
+              <button class="time-option" type="button">4–6pm</button>
+            </div>
+          </section>
+          <section class="delivery-methods">
+            <button class="delivery-method active" type="button" data-method="Standard Delivery" data-price="Free" data-detail="Within 2–3 hours">
+              <span class="method-icon van">▰</span><span class="method-copy"><strong>Standard Delivery</strong><small>Within 2–3 hours</small></span><b class="method-price">Free</b><i class="method-radio"></i>
+            </button>
+            <button class="delivery-method" type="button" data-method="Express Delivery" data-price="+ $2.99" data-detail="Within 1 hour">
+              <span class="method-icon bolt">ϟ</span><span class="method-copy"><strong>Express Delivery</strong><small>Within 1 hour</small></span><b class="method-price">+ $2.99</b><i class="method-radio"></i>
+            </button>
+            <button class="delivery-method" type="button" data-method="Store Pickup" data-price="Free" data-detail="Collect from store">
+              <span class="method-icon store">▣</span><span class="method-copy"><strong>Store Pickup</strong><small>Collect from store</small></span><b class="method-price">Free</b><i class="method-radio"></i>
+            </button>
+          </section>
+          <div class="estimated"><span>ⓘ</span> Estimated arrival: <strong class="arrival-value">Today, 6–8pm</strong></div>
+          <button class="premium-confirm-btn" type="button"><span>Confirm Slot</span><b>→</b></button>
+          <div class="premium-success" role="status" aria-live="polite"></div>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <footer>FOLLOW FOR MORE UI INSPIRATION</footer>
+
+  <section class="code-panels" aria-label="Readable code shown in the video">
+    <div class="code-panel">
+      <div class="window-bar"><i></i><i></i><i></i><span>HTML</span></div>
+      <pre><code>&lt;div class="delivery-card premium-card"&gt;
+  &lt;div class="premium-hero"&gt;&lt;/div&gt;
+  &lt;div class="premium-date-section"&gt;
+    &lt;button class="date-option active" type="button"
+      data-date="Today" data-day="Nov 4"&gt;
+    &lt;/button&gt;
+  &lt;/div&gt;
+  &lt;div class="premium-time-section"&gt;&lt;/div&gt;
+  &lt;div class="premium-delivery-methods"&gt;
+    &lt;button class="delivery-method" type="button"
+      data-method="Standard Delivery"
+      data-price="Free"&gt;&lt;/button&gt;
+  &lt;/div&gt;
+  &lt;button class="premium-confirm-btn" type="button"&gt;
+    &lt;span&gt;Confirm Slot&lt;/span&gt;
+    &lt;i class="fa-solid fa-arrow-right"&gt;&lt;/i&gt;
+  &lt;/button&gt;
+&lt;/div&gt;</code></pre>
+    </div>
+    <div class="code-panel">
+      <div class="window-bar"><i></i><i></i><i></i><span>CSS</span></div>
+      <pre><code>.premium-card {
+  box-shadow: 0 20px 50px #7125f112,
+    0 5px 15px #7125f10d;
+}
+
+.premium-hero {
+  background: radial-gradient(
+    circle at 50% 20%, #e5d7ff, transparent 65%
+  ), linear-gradient(135deg, #f6f0ff, #fff);
+}
+
+.date-option.active {
+  background: linear-gradient(
+    145deg, #8d42ff, #5b16ee
+  );
+}
+
+.premium-confirm-btn.success {
+  background: linear-gradient(
+    110deg, rgb(22, 163, 106), rgb(7, 134, 78)
+  );
+  box-shadow: rgba(27, 163, 106, .25) 0 10px 22px;
+}</code></pre>
+    </div>
+    <div class="code-panel js-panel">
+      <div class="window-bar"><i></i><i></i><i></i><span>JavaScript</span></div>
+      <pre><code>dateOptions.forEach(option =&gt;
+  option.addEventListener('click', () =&gt; {
+    dateOptions.forEach(item =&gt;
+      item.classList.remove('active'));
+    option.classList.add('active');
+    selectedDate = option.dataset.date;
+    updateEstimatedArrival();
+  })
+);</code></pre>
+    </div>
+  </section>
+</main>
+<script src="js/app.js"></script>
+</body></html>
